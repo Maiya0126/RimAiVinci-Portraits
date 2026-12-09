@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "id": "d55c9fa1-d883-424a-bec9-9cb3f0ab021f",
+  "title": "小小绮罗",
+  "author": "Maiya0126",
+  "prompt": "忘了",
+  "negative": "",
+  "provider": "",
+  "model": "",
+  "style": "",
+  "mode": 0,
+  "i2i_strength": null,
+  "pawn_type": 0,
+  "race": "Kiiro_Race",
+  "gender": "Female",
+  "state": 0,
+  "tags": "绮罗",
+  "is_original": true,
+  "note": "",
+  "thumb_path": "thumbs/d55c9fa1-d883-424a-bec9-9cb3f0ab021f.jpg",
+  "preview_path": "previews/d55c9fa1-d883-424a-bec9-9cb3f0ab021f.jpg",
+  "created_at": "2026-12-09T13:43:10.423Z"
+}
