@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "id": "f10d8fdd-2018-4867-9471-3ccd62758280",
+  "title": "transparent-test",
+  "author": "test",
+  "prompt": "transparent alpha test",
+  "negative": "",
+  "provider": "",
+  "model": "",
+  "style": "",
+  "mode": 0,
+  "i2i_strength": null,
+  "pawn_type": 0,
+  "race": "",
+  "gender": "",
+  "state": 0,
+  "tags": "",
+  "is_original": true,
+  "note": "",
+  "thumb_path": "thumbs/f10d8fdd-2018-4867-9471-3ccd62758280.png",
+  "preview_path": "previews/f10d8fdd-2018-4867-9471-3ccd62758280.png",
+  "created_at": "2026-12-09T14:35:24.295Z"
+}
