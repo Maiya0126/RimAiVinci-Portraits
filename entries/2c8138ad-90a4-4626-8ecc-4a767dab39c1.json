@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "id": "2c8138ad-90a4-4626-8ecc-4a767dab39c1",
+  "title": "零 Q版",
+  "author": "Maiya0126",
+  "prompt": "根据0号原型体生成",
+  "negative": "",
+  "provider": "",
+  "model": "",
+  "style": "",
+  "mode": 0,
+  "i2i_strength": null,
+  "pawn_type": 1,
+  "race": "TITAN_ThrumboPrototype",
+  "gender": "Female",
+  "state": 0,
+  "tags": "零, 0号原型体, 敲击兽",
+  "is_original": true,
+  "note": "0号原型体觉醒后的Q版人形",
+  "thumb_path": "thumbs/2c8138ad-90a4-4626-8ecc-4a767dab39c1.png",
+  "preview_path": "previews/2c8138ad-90a4-4626-8ecc-4a767dab39c1.png",
+  "created_at": "2026-12-12T09:58:07.022Z"
+}
