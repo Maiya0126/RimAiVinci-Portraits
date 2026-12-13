@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "id": "9d48c513-9d78-48f5-b54a-3e4916996cba",
+  "title": "米夏",
+  "author": "Maiya0126",
+  "prompt": "来自贴吧 米夏 大厨",
+  "negative": "",
+  "provider": "",
+  "model": "",
+  "style": "Standard",
+  "mode": 0,
+  "i2i_strength": 0,
+  "pawn_type": 0,
+  "race": "Milira_Race",
+  "gender": "Female",
+  "state": 0,
+  "tags": "米夏, 米莉拉",
+  "is_original": false,
+  "note": "来自贴吧",
+  "thumb_path": "thumbs/9d48c513-9d78-48f5-b54a-3e4916996cba.png",
+  "preview_path": "previews/9d48c513-9d78-48f5-b54a-3e4916996cba.png",
+  "created_at": "2026-12-13T15:05:45.492Z"
+}
