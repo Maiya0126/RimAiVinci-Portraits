@@ -1,9 +1,29 @@
 {
   "v": 1,
-  "generated_at": "2026-12-13T15:34:37.600Z",
-  "count": 9,
+  "generated_at": "2026-12-13T15:55:48.543Z",
+  "count": 10,
   "parts": [],
   "entries": [
+    {
+      "i": "71ecd295-f22c-422a-8f3a-af3dbd84244d",
+      "t": "mode-edit-test",
+      "a": "test",
+      "s": "",
+      "p": "",
+      "m": "",
+      "pt": 0,
+      "r": "",
+      "g": "",
+      "st": 0,
+      "o": 1,
+      "n": "",
+      "th": "thumbs/71ecd295-f22c-422a-8f3a-af3dbd84244d.jpg",
+      "pv": "previews/71ecd295-f22c-422a-8f3a-af3dbd84244d.jpg",
+      "l": 0,
+      "d": 0,
+      "u": 0,
+      "c": "2026-12-13T15:55:16.935+00:00"
+    },
     {
       "i": "8fb75265-e83f-4baf-8a41-9aafc13584ca",
       "t": "零 少女",
@@ -19,7 +39,7 @@
       "n": "",
       "th": "thumbs/8fb75265-e83f-4baf-8a41-9aafc13584ca.png",
       "pv": "previews/8fb75265-e83f-4baf-8a41-9aafc13584ca.png",
-      "l": 0,
+      "l": 1,
       "d": 0,
       "u": 0,
       "c": "2026-12-13T15:34:21.116+00:00"
