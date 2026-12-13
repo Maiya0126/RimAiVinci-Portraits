@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "id": "fa795044-70cf-4ae4-a6a4-2adfde5f1eda",
+  "title": "莉迪亚",
+  "author": "Maiya0126",
+  "prompt": "来自贴吧 米帝 米夏",
+  "negative": "",
+  "provider": "",
+  "model": "",
+  "style": "Standard",
+  "mode": 0,
+  "i2i_strength": 0,
+  "pawn_type": 0,
+  "race": "Milira_Race",
+  "gender": "Female",
+  "state": 0,
+  "tags": "莉迪亚, 米帝, 米莉拉",
+  "is_original": false,
+  "note": "来自贴吧",
+  "thumb_path": "thumbs/fa795044-70cf-4ae4-a6a4-2adfde5f1eda.png",
+  "preview_path": "previews/fa795044-70cf-4ae4-a6a4-2adfde5f1eda.png",
+  "created_at": "2026-12-13T15:06:33.543Z"
+}
