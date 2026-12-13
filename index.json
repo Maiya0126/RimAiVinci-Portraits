@@ -1,9 +1,29 @@
 {
   "v": 1,
-  "generated_at": "2026-12-13T15:08:07.901Z",
-  "count": 8,
+  "generated_at": "2026-12-13T15:34:37.600Z",
+  "count": 9,
   "parts": [],
   "entries": [
+    {
+      "i": "8fb75265-e83f-4baf-8a41-9aafc13584ca",
+      "t": "零 少女",
+      "a": "Maiya0126",
+      "s": "",
+      "p": "",
+      "m": "",
+      "pt": 0,
+      "r": "TITAN_ZeroRace",
+      "g": "Female",
+      "st": 0,
+      "o": 1,
+      "n": "",
+      "th": "thumbs/8fb75265-e83f-4baf-8a41-9aafc13584ca.png",
+      "pv": "previews/8fb75265-e83f-4baf-8a41-9aafc13584ca.png",
+      "l": 0,
+      "d": 0,
+      "u": 0,
+      "c": "2026-12-13T15:34:21.116+00:00"
+    },
     {
       "i": "fc809818-4ebe-4610-9ac6-f7b6f2b88d39",
       "t": "霓羽",
