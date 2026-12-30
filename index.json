@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "generated_at": "2026-12-30T06:22:16.394Z",
+  "generated_at": "2026-12-30T15:07:20.947Z",
   "count": 11,
   "parts": [],
   "entries": [
@@ -20,8 +20,8 @@
       "th": "thumbs/d1aeb6df-cac3-431c-89cc-a3f16e11170f.png",
       "pv": "previews/d1aeb6df-cac3-431c-89cc-a3f16e11170f.png",
       "l": 0,
-      "d": 0,
-      "u": 0,
+      "d": 1,
+      "u": 1,
       "c": "2026-12-29T05:12:58.451+00:00"
     },
     {
@@ -40,8 +40,8 @@
       "th": "thumbs/e37b0a9e-aabf-4ca2-bca3-fc34572dff7a.png",
       "pv": "previews/e37b0a9e-aabf-4ca2-bca3-fc34572dff7a.png",
       "l": 0,
-      "d": 0,
-      "u": 0,
+      "d": 1,
+      "u": 1,
       "c": "2026-12-29T04:59:49.79+00:00"
     },
     {
@@ -140,8 +140,8 @@
       "th": "thumbs/9d48c513-9d78-48f5-b54a-3e4916996cba.png",
       "pv": "previews/9d48c513-9d78-48f5-b54a-3e4916996cba.png",
       "l": 1,
-      "d": 0,
-      "u": 0,
+      "d": 1,
+      "u": 1,
       "c": "2026-12-13T15:05:45.492+00:00"
     },
     {
